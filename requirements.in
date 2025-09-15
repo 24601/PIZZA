@@ -3,6 +3,6 @@ openai==1.19.0
 pandas==2.2.2
 python-dotenv==1.0.1
 rich==13.7.1
-scikit-learn==1.4.2
+scikit-learn==1.5.0
 torch==2.2.1
-transformers==4.43.1
+transformers==4.53.0
